@@ -1,2 +1,1 @@
-# libft_rep
-42 libft
+reprogramming some classic functions from the main C libraries.
